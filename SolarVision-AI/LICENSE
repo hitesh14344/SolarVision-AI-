@@ -1,0 +1,16 @@
+SolarVision AI – Professional Geospatial Intelligence Platform
+SPDX-License-Identifier: GPL-3.0-or-later
+
+License Selection Rationale:
+SolarVision AI integrates PyQt5 (GNU GPL v3), QGIS / PyQGIS (GNU GPL v2+),
+and Ultralytics YOLO (AGPL-3.0 / commercial license). Because PyQt5 and QGIS
+require copyleft compatibility for open-source distribution, this project is
+distributed under the GNU General Public License v3.0 or later (GPL-3.0-or-later)
+rather than MIT.
+
+Full license text: https://www.gnu.org/licenses/gpl-3.0.en.html
+
+Note on Optional Dependencies:
+If you bundle or redistribute Ultralytics YOLO weights or source code under
+open-source terms, ensure compliance with AGPL-3.0 or obtain an appropriate
+commercial license from Ultralytics.

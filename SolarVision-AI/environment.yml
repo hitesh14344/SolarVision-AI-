@@ -1,0 +1,32 @@
+name: solarvision-ai
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - qgis>=3.34,<3.40
+  - pyqt=5.15
+  - gdal>=3.8
+  - proj>=9.3
+  - geos>=3.12
+  - rasterio>=1.3.9
+  - geopandas>=1.0
+  - shapely>=2.0
+  - pyproj>=3.6
+  - numpy>=1.26,<2.3
+  - scipy>=1.11
+  - scikit-image>=0.22
+  - opencv>=4.8
+  - pyqtgraph>=0.13
+  - matplotlib>=3.8
+  - pandas>=2.1
+  - openpyxl>=3.1
+  - reportlab>=4.0
+  - pyyaml>=6.0
+  - psutil>=5.9
+  - pytest>=8.0
+  - pip
+  - pip:
+      - torch>=2.1.0
+      - ultralytics>=8.1.0
+      - pyinstaller>=6.3.0
